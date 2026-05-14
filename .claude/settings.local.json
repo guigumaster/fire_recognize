@@ -3,7 +3,13 @@
     "allow": [
       "Skill(pdf)",
       "Bash(python *)",
-      "Bash(pip install *)"
+      "Bash(pip install *)",
+      "Bash(git push *)",
+      "Bash(git config *)",
+      "Bash(curl -sI --connect-timeout 10 https://github.com)",
+      "Bash(curl -v --connect-timeout 5 https://github.com)",
+      "Bash(netsh winhttp *)",
+      "Bash(reg query *)"
     ]
   }
 }
